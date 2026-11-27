@@ -1,6 +1,11 @@
 # Most settings live in conf.d/ (loaded first, in name order) and functions/ (loaded on first use)
 starship init fish | source
 
+if status is-interactive; and set -q SSH_CONNECTION
+  tat 3
+end
+
+
 # >>> claude-multiprofile >>>
 # Managed by claude-multiprofile. Edits inside this block may be overwritten.
 # Run `claude-multiprofile list` to see what's configured.
