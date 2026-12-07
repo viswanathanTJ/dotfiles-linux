@@ -67,7 +67,8 @@
       },
       {
         "id": "4a54b198-1d16-4ebf-b69d-c765154a4bd5",
-        "type": "reset-timer"
+        "type": "custom-command",
+        "commandPath": "sh -c \"$HOME/.config/ccstatusline/reset-clock.sh\""
       },
       {
         "id": "0a92fb42-3b03-4d0b-9b52-f076163b4ced",
